@@ -6,6 +6,8 @@ h1 { margin: 0; }
 form { display: grid; gap: .6rem; background: #fff; padding: 1rem; border-radius: 10px; box-shadow: 0 1px 4px #0001; }
 input, textarea, button { font: inherit; }
 input:not([type]), textarea { width: 100%; padding: .5rem .6rem; border: 1px solid #ccc; border-radius: 6px; }
+textarea { resize: vertical; max-width: 100%; }
+form { grid-template-columns: minmax(0, 1fr); }
 .hp { position: absolute; left: -9999px; }
 .toolbar { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
 .toolbar button { padding: .3rem .7rem; border: 1px solid #ccc; background: #fafafa; border-radius: 6px; cursor: pointer; }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment Wall</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Comment Wall</h1>
+    <p class="sub">Leave a message, draw something, or both.</p>
+
+    <form id="form" autocomplete="off">
+      <input id="name" maxlength="40" placeholder="Your name (optional)">
+      <textarea id="message" maxlength="1000" rows="3" placeholder="Write a comment…"></textarea>
+
+      <!-- honeypot: humans never see or fill this -->
+      <input id="website" name="website" tabindex="-1" aria-hidden="true" class="hp">
+
+      <div class="toolbar">
+        <input type="color" id="color" value="#222222" title="Colour">
+        <input type="range" id="size" min="1" max="30" value="4" title="Brush size">
+        <button type="button" id="eraser">Eraser</button>
+        <button type="button" id="undo">Undo</button>
+        <button type="button" id="clear">Clear</button>
+      </div>
+      <canvas id="canvas" width="600" height="360"></canvas>
+
+      <button type="submit" id="submit">Post</button>
+      <p id="status" role="status"></p>
+    </form>
+
+    <section id="comments"><p class="muted">Loading comments…</p></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
